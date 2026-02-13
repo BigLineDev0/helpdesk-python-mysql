@@ -24,8 +24,6 @@ CREATE TABLE demandes (
     CONSTRAINT fk_id_utilisateur FOREIGN KEY (id_utilisateur) REFERENCES utilisateurs(id_utilisateur) ON DELETE CASCADE
 );
 
-INSERT INTO utilisateurs(prenom, nom, email, password) VALUES("Super", "Admin", "admin@gmail.com", "pass");
-
 SELECT 
     u.prenom,
     u.nom,

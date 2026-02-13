@@ -33,7 +33,7 @@ Ce projet a été réalisé dans le cadre d’un apprentissage du développement
 
 1. Cloner le projet :
 ```bash
-git clone https://github.com/mamesayelom/gestion_stock.git
+git clone https://github.com/BigLineDev0/helpdesk-python-mysql.git
 
 ```
 
@@ -51,9 +51,11 @@ git clone https://github.com/mamesayelom/gestion_stock.git
 
 - Créer la base MySQL
 
-- Importer le script SQL (tables + contraintes)
+- Importer le script SQL (tables + contraintes) dans database/schema_support.sql
 
-- Mettre à jour les paramètres de connexion dans database/db_connection.py
+- Modifier le fichier database/db_connexion-exemple.py par db_connexion.py
+
+- Mettre à jour les paramètres de connexion dans database/db_connexion.py
 
 ## Lancement
 - python main.py
