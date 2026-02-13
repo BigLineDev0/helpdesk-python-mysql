@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env/
+.venv/
+env/
+
+database/__pycache__
+database/db_connexion.py
+
+Models/__pycache__
